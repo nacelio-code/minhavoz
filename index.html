@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minha Voz Agora</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <header>
+        <h1>Minha Voz Agora</h1>
+        <p>Vote em enquetes sociais e veja o pulso da opinião pública!</p>
+    </header>
+
+    <main>
+        <div id="enquete-container">
+            <h2>Você acredita que o transporte público na sua cidade é eficiente?</h2>
+            
+            <div id="opcoes-voto">
+                <button data-opcao="Sim" onclick="votar(this)">✅ Sim, é eficiente</button>
+                <button data-opcao="Mais ou Menos" onclick="votar(this)">🟡 Mais ou Menos</button>
+                <button data-opcao="Não" onclick="votar(this)">❌ Não, é ineficiente</button>
+            </div>
+
+            <p id="msg-voto" style="color: red; margin-top: 15px;"></p>
+        </div>
+
+        <div id="grafico-container">
+            <h2>Resultados em Tempo Real (Total: <span id="total-votos">0</span> votos)</h2>
+            <canvas id="graficoResultados"></canvas>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
